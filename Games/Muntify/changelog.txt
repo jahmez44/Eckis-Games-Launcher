@@ -1,1 +1,4 @@
+Version 2.0.1
+The download works again.
+
 Added Media: built-in photo and video viewer (merged from Eckis Media Viewer)
